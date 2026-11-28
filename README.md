@@ -6,6 +6,8 @@ O **Levve** é uma aplicação web (Single Page Application) desenvolvida com **
 
 ---
 
+![screenshot do app](./screenshot.png)
+
 ## ✨ Funcionalidades Principais
 
 ### 🧠 Inteligência Artificial (Gemini AI)
